@@ -1,0 +1,505 @@
+Account Category,Level A Value,Level A Title,Level B Value,Level B Title,Level C Value,Level C Title,Level D Value,Level D Title,Description  ,Resources/Policy Information
+Expense,50000A,Salaries and wages,50000B,Academic salaries and wages,50000C,Academic salaries and wages,50000D,Academic salaries and wages,"Records salaries and salary equivalents paid to academics. Includes bonuses, leave pay, and other compensation.","Academic Personnel and Programs Salary Administration - Section IV  
+http://www.ucop.edu/academic-personnel-programs/_files/sections/sec4-list.pdf"
+Expense,50000A,Salaries and wages,50100B,Non-academic salaries and wages,50100C,Non-academic salaries and wages,50100D,Non-academic salaries and wages,"Records salaries and salary equivalents paid to non-academics. Includes bonuses, leave pay, and other compensation","Personnel Policies for Staff Members PPSM-30: Compensation    
+http://policy.ucop.edu/doc/4010400/PPSM-30"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50200C,Medical S&W:  management and supervision,50200D,Medical S&W:  management and supervision,"Records medical center salaries and salary equivalents paid to management and supervision. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50210C,Medical S&W:  technicians and specialists,50210D,Medical S&W:  technicians and specialists,"Records medical center salaries and salary equivalents paid to technicians and specialists. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50220C,Medical S&W:  registered nurses,50220D,Medical S&W:  registered nurses,"Records medical center salaries and salary equivalents paid to registered nurses. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50230C,Medical S&W:  licensed vocational nurses,50230D,Medical S&W:  licensed vocational nurses,"Records medical center salaries and salary equivalents paid to licensed vocational nurses. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50240C,Medical S&W:  aides and orderlies,50240D,Medical S&W:  aides and orderlies,"Records medical center salaries and salary equivalents paid to aides and orderlies. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50250C,Medical S&W:  clerical and other administrative,50250D,Medical S&W:  clerical and other administrative,"Records medical center salaries and salary equivalents paid to clerical and other administrative. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50260C,Medical S&W:  environmental and food service,50260D,Medical S&W:  environmental and food service,"Records medical center salaries and salary equivalents paid to environmental and food service. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50270C,Medical S&W:  physicians,50270D,Medical S&W:  physicians,"Records medical center salaries and salary equivalents paid to physicians. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50280C,Medical S&W:  non-physician medical practitioners,50280D,Medical S&W:  non-physician medical practitioners,"Records medical center salaries and salary equivalents paid to non-physician medical practitioner. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50290C,Medical S&W:  other salaries and wages,50290D,Medical S&W:  other salaries and wages,"Records medical center incentives, recognition, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50300C,"Medical S&W:  non-productive, vacation, leave",50300D,"Medical S&W:  non-productive, vacation, leave","Records medical center non-productive, vacation and leave expense.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50310C,Medical S&W:   therapists and others,50310D,Medical S&W:   therapists and others,Records medical center salary and salary equivalents paid to respiratory therapists and others (e.g. pharmacists),"Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50320C,Medical S&W:  residents and interns,50320D,Medical S&W:  residents and interns,"Records medical center salaries and salary equivalents paid to residents and interns. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50330C,Medical S&W:  registry nursing personnel,50330D,Medical S&W:  registry nursing personnel,Records medical center salary and salary equivalents paid to nurses temporarily contracted out of a Nursing Registry,"Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50340C,Medical S&W:  temp personnel,50340D,Medical S&W:  temp personnel,"Records medical center salaries and salary equivalents paid to temp personnel. Includes bonuses, leave pay, and other compensation.","Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50200B,Medical - salaries and wages,50350C,Medical S&W:  salary payroll clearing,50350D,Medical S&W:  salary payroll clearing,Records payroll clearing transactions,"Accounting Manual AM_P-196-37 Payroll: Health Sciences Compensation
+https://policy.ucop.edu/doc/3410265/AM-P196-37"
+Expense,50000A,Salaries and wages,50400B,Accruals,50400C,Salary accrual,50400D,Salary accrual,"Records salary accrual at fiscal year end for salary earned during fiscal year, but paid in the following fiscal year","Academic Personnel and Programs Salary Administration - Section IV  
+http://www.ucop.edu/academic-personnel-programs/_files/sections/sec4-list.pdf"
+Expense,50000A,Salaries and wages,50450B,Elimination of capitalized salaries and wages,50450C,Elimination of capitalized salary and wages,50450D,Elimination of capitalized salary and wages,Records elimination entry to reduce salary and wage cost and capitalize those costs as a fixed asset.,"Accounting Manual AM-P-413-3: Investment in Plant-Capitalization and Elimination in current Funds
+https://policy.ucop.edu/doc/3410286/AM-P415-3"
+Expense,50500A,Pension benefits,50500B,UCRP,50500C,UCRP cash contributions,50500D,UCRP cash contributions,Records employer contribution to UCRP,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50500B,UCRP,50510C,UCRP principal supplemental assessment ,50510D,UCRP principal supplemental assessment ,Records supplemental principal assessment associated with UCRP,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50500B,UCRP,50520C,GASB 68 Actuarial adjustments,50520D,GASB 68 Actuarial adjustments,Records GASB 68 actuarial adjustments associated with UCRP,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50500B,UCRP,50530C,DB-Supplemental plan employer contribution,50530D,DB-Supplemental plan employer contribution,Records supplemental employer contribution associated with defined benefit plan in UCRP,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50500B,UCRP,50540C,DC Choice Plan employer contribution,50540D,DC Choice Plan employer contribution,Records employer contribution associated with DC Choice plan in UCRP,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50500B,UCRP,50550C,UCRP Supplemental assessment - interest,50550D,UCRP Supplemental assessment - interest,Records supplemental interest assessment,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50560B,PERS,50560C,PERS Regent's contribution,50560D,PERS Regent's contribution,Records employer contribution to Public Employees Retirement System (PERS),"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50570B,Defined contribution plans,50570C,Summer salaries contribution,50570D,Summer salaries contribution,Records defined contribution plan expense for summer salary contributions,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50570B,Defined contribution plans,50580C,Senior management supplement,50580D,Senior management supplement,Records defined contribution plan expense for senior management supplemental contributions,"Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50500A,Pension benefits,50590B,Other retirement plans,50590C,"CHRCO, OCERS, etc.",50590D,"CHRCO, OCERS, etc.","Records pension benefit expense associated with other retirement plans (e.g. CHRCO, OCERS, etc.)","Accounting Manual - AM-P-196-78:  Payroll: UCRS Accounting Procedures
+https://policy.ucop.edu/doc/3410274/AM-P196-78"
+Expense,50600A,Retiree health benefits,50600B,OPEB cash contribution,50600C,OPEB cash contribution,50600D,OPEB cash contribution,Records the university's contribution for employee retiree health benefits,"Accounting Manual - AM-P-196-81 Accounting and Financial Reporting for Other Postemployment Benefits
+https://policy.ucop.edu/doc/3410276/AM-P196-81"
+Expense,50600A,Retiree health benefits,50610B,GASB 75 actuarial adjustment,50610C,GASB 75 actuarial adjustment,50610D,GASB 75 actuarial adjustment,Records GASB 75 actuarial adjustments related to retiree health benefits,"Accounting Manual - AM-P-196-81 Accounting and Financial Reporting for Other Postemployment Benefits
+https://policy.ucop.edu/doc/3410276/AM-P196-81"
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50700C,Group health insurance,50700D,Group health insurance,Records expenses related to group health insurance for multiple enrollees,Business and Finance Bulletin BUS-81:  Insurance Programs    http://policy.ucop.edu/doc/3520505/BFB-BUS-81
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50700C,Group health insurance,50701D,Rebates from insured plans (UCRS/OPEB use only),Record rebates from insured and self insured plans,
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50700C,Group health insurance,50702D,Implicit subsidy,Record implicit subsidy,
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50700C,Group health insurance,50703D,Self insured plans (UCRS/OPEB only),Record self insured plans (OPEB/UCRS only),
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50700C,Group health insurance,50704D,Rebates from self insured plans (UCRS/OPEB use only),Record rebates from self insured plans,
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50710C,Group life insurance,50710D,Group life insurance,Records expenses related to group life insurance for multiple enrollees,Business and Finance Bulletin BUS-81:  Insurance Programs    http://policy.ucop.edu/doc/3520505/BFB-BUS-81
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50720C,Workers' compensation insurance,50720D,Workers' compensation insurance,Records expenses related to Workers' Compensation Insurance,Business and Finance Bulletin BUS-81:  Insurance Programs    http://policy.ucop.edu/doc/3520505/BFB-BUS-81
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50730C,Disability insurance,50730D,Disability insurance,Records expenses related to Disability Insurance,Business and Finance Bulletin BUS-81:  Insurance Programs    http://policy.ucop.edu/doc/3520505/BFB-BUS-81
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50740C,Other employee benefits,50740D,Other employee benefits,Records other non-campus-specific employee benefit costs,
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50740C,Other employee benefits,50741D,Paid family care and bonding leave,Records benefit cost associated with paid family care and bonding leave,
+Expense,50700A,Other employee benefits,50700B,Health and welfare benefits,50740C,Other employee benefits,50742D,Faculty Childbearing and Childrearing ,For tracking Faculty Childbearing and Childrearing (CB/CR) benefit that is included in CBR in FY2026,
+Expense,50700A,Other employee benefits,50750B,Payroll Tax Expense,50750C,FICA - Medicare,50750D,FICA - Medicare,Records the Employer's share of payroll tax expenses levied against employee payroll for FICA -Medicare,"Accounting Manual AM-P-196-30  Payroll: OSDI and Medicare Contributions
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-196-30%20OASDI%20and%20Medicare_2018%20Updates.pdf"
+Expense,50700A,Other employee benefits,50750B,Payroll Tax Expense,50760C,FICA - OASDI,50760D,FICA - OASDI,Records the Employer's share of payroll tax expenses levied against employee payroll for FICA - OASDI,"Accounting Manual AM-P-196-30  Payroll: OSDI and Medicare Contributions
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-196-30%20OASDI%20and%20Medicare_2018%20Updates.pdf"
+Expense,50700A,Other employee benefits,50750B,Payroll Tax Expense,50770C,State and federal unemployment insurance,50770D,State and federal unemployment insurance,Records the Employer's share of payroll tax expenses levied against employee payroll related to State and Federal unemployment insurance,Accounting Manual AM FA-196-77   Unemployment Insurance   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Expense,50700A,Other employee benefits,50800B,Composite Benefit Rate (CBR) campus payment,50800C,Composite Benefit Rate Campus (CBR) campus payment,50800D,Composite Benefit Rate Campus (CBR) campus payment,Records expense paid by the campuses to OP for benefits expense according to employee-type grouping. Also includes Incentive Award Program (IAP) expenses,
+Expense,50700A,Other employee benefits,50810B,Local (campus-specific) benefit programs,50810C,Local (campus-specific) benefit programs,50810D,Local (campus-specific) benefit programs,"Records Local Benefits Programs payouts, which includes relocation allowance",Business and Finance Bulletin G-13: Policy and Regulations Governing Moving and Relocation  http://policy.ucop.edu/doc/3420347/BFB-G-13 
+Expense,50700A,Other employee benefits,50820B,Benefits accrual,50820C,Benefits accrual,50820D,Benefits accrual,Records year end benefit accrual,
+Expense,50700A,Other employee benefits,50820B,Benefits accrual,50825C,Sick accrual,50825D,Sick accrual,Records sick accrual in accordance with GASB 101 - Compensated Absences.,GASB Standard Statement No. 101 – Compensated Absences and related guidance at https://ucofficeofthepresident.sharepoint.com/sites/finacct/gasb/default.aspx
+Expense,50700A,Other employee benefits,50820B,Benefits accrual,50830C,Vacation accrual,50830D,Vacation accrual,Records vacation accrual.,"PPSM-2.210 Absence From Work
+https://policy.ucop.edu/doc/4010406/PPSM%202.210
+
+Accounting Manual AM-P-196-13 Payroll: Attendance, Time Reporting, and Leave Accrual Records
+https://policy.ucop.edu/doc/3410255/AM-P196-13"
+Expense,50700A,Other employee benefits,50850B,Elimination of capitalized benefits,50850C,Elimination of capitalized benefits,50850D,Elimination of capitalized benefits,Records elimination entry to reduce benefit cost and capitalize those costs as a fixed asset.,"Accounting Manual AM-P-413-3: Investment in Plant-Capitalization and Elimination in current Funds
+https://policy.ucop.edu/doc/3410286/AM-P415-3"
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50900D,Benefit payments - Member Withdrawals (UCRS/OPEB use only),Record benefit payments paid for member withdrawals,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50901D,Benefit payments - Preretirement survivor payments (UCRS/OPEB use only),Record benefit payments paid for survivor benefits,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50902D,Benefit payments - Retirement payments (UCRS/OPEB use only),Record retirement benefit payments,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50903D,Benefit payments - Plan Benefits (UCRS/OPEB use only),Record retirement benefit payments,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50904D,Benefit payments - Cost of Living (UCRS/OPEB use only),Record benefit payments paid for the cost of living adjustments,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50905D,Benefit payments - Death payments (UCRS/OPEB use only),Record benefit payments paid for death benefits,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50906D,Benefit payments - Disability Payments (UCRS/OPEB use only),Record benefit payments for diasability payments,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50907D,Benefit payments - Lump Sum cashouts (UCRS/OPEB use only),Record benefit payments for lump sum cash outs,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50900C,Participant benefit payments  (UCRS/OPEB use only),50908D,Benefit payments - Participant withdrawals and loans (UCRS/OPEB use only),Record withdrawals from the plan paid to the participant and transfers to UC. ,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50920C,Plan administration expenses (UCRS/OPEB use only),50920D, Plan administration expenses (UCRS/OPEB use only),,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50922C,Other plan expenses (UCRS/OPEB use only),50922D,Other plan expenses (UCRS/OPEB use only),,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50925C,Loan withdrawls (UCRS/OPEB use only),50925D,Loan Withdrawals (UCRS/OPEB use only),,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50927C,Interfund transfers (UCRS/OPEB use only),50927D,Interfund transfers (UCRS/OPEB use only),,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50929C,Plan transfers (UCRS/OPEB use only),50929D,Plan transfers (UCRS/OPEB use only),,
+Expense,50700A,Other employee benefits,50900B,Retirement Plan expenses (UCRS/OPEB use only),50940C,Medicare Part B reimbursements (UCRS/OPEB use only),50940D,Medicare Part B reimbursements (UCRS/OPEB use only),,
+Expense,51000A,Financial aid and scholarships,51000B,Undergraduate aid and scholarships,51000C,Undergraduate aid and scholarships,51000D,Undergraduate aid and scholarships - gross ,Records expenses related to aid and scholarships paid to undergraduate student. Includes expenses related to tuition and fee remission and waivers,Regents Policy 3201:  The University of California Financial Aid Policy   http://regents.universityofcalifornia.edu/governance/policies/3201.html
+Expense,51000A,Financial aid and scholarships,51000B,Undergraduate aid and scholarships,51000C,Undergraduate aid and scholarships,51001D,Undergraduate aid and scholarships - discounts and allowances ,Records expenses related to aid and scholarships paid to undergraduate student. Includes expenses related to tuition and fee remission and waivers,Regents Policy 3201:  The University of California Financial Aid Policy   http://regents.universityofcalifornia.edu/governance/policies/3201.html
+Expense,51000A,Financial aid and scholarships,51100B,Graduate aid and fellowship,51100C,Graduate aid and fellowship,51100D,Graduate aid and scholarships – gross ,Records aid and fellowships paid to graduate academic and professional students. Includes expenses related to tuition and fee remission and waivers,Regents Policy 3201:  The University of California Financial Aid Policy   http://regents.universityofcalifornia.edu/governance/policies/3201.html
+Expense,51000A,Financial aid and scholarships,51100B,Graduate aid and fellowship,51100C,Graduate aid and fellowship,51101D,Graduate aid and scholarships – discounts and allowances ,Records aid and fellowships paid to graduate academic and professional students. Includes expenses related to tuition and fee remission and waivers,Regents Policy 3201:  The University of California Financial Aid Policy   http://regents.universityofcalifornia.edu/governance/policies/3201.html
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52000C,Prosthesis,52000D,Prosthesis,Records prosthesis costs ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52005C,Sutures and surgical needles,52005D,Sutures and surgical needles,Records sutures and surgical needles ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52010C,Surgical packs and sheets,52010D,Surgical packs and sheets,Records surgical packs and sheets,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52015C,Surgical supplies - general,52015D,Surgical supplies - general,Records general surgical supplies,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52020C,Anesthetic materials,52020D,Anesthetic materials,Records anesthetic materials,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52025C,Oxygen and other medical gases,52025D,Oxygen and other medical gases,Records oxygen and other medical gases ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52030C,IV solutions,52030D,IV solutions,Records IV solutions ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52035C,Pharmaceuticals,52035D,Pharmaceuticals,Records pharmaceuticals ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52040C,Radioactive materials,52040D,Radioactive materials,Records radioactive materials ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52045C,Radiology films,52045D,Radiology films,Records radiology films,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52050C,Other medical care materials and supplies,52050D,Other medical care materials and supplies,Records other medical care materials and supplies,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52055C,Blood and blood products,52055D,Blood and blood products,Records other medical care materials and supplies ,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52000B,Health supplies and pharmaceuticals,52060C,Instruments and minor medical equipment,52060D,Instruments and minor medical equipment,Records instruments and minor medical equipment,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52200C,Food and beverage supplies,52200D,Food and beverage supplies,Records purchase of food and beverages used in operations or for resale,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52210C,Bookstore items for resale,52210D,Bookstore items for resale,Records purchase of bookstore items for resale,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52220C,Office and administrative supplies,52220D,Office and administrative supplies,Records the cost of general office supplies,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52230C,"Physical plant, manufacturing, and furnishing materials",52230D,"Physical plant, manufacturing, and furnishing materials","Records cost of construction, maintenance, cleaning, fabrication, manufacturing, and furniture expenses","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52240C,Laboratory supplies,52240D,Laboratory supplies,"Records costs of measuring and testing equipment, other lab supplies, and live plant and animal material and supplies","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52250C,Printed items and other classroom teaching aides,52250D,Printed items and other classroom teaching aides,"Records the cost of printed materials for classroom use and other teaching aides, such as maps, models, and materials for demonstrations. Excludes research and lab supplies.","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52260C,Subscriptions and memberships - federally chargeable,52260D,Subscriptions and memberships - federally chargeable,"Records the cost of subscriptions to academic papers, magazines, and other services and association memberships that are federally chargeable","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52270C,Subscriptions - federally unchargeable,52270D,Subscriptions - federally unchargeable,"Records the cost of subscriptions to academic papers, magazines, and other services and association memberships that are not federally chargeable","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52280C,Employee wearing apparel,52280D,Employee wearing apparel,"Records medical supplies, devices, equipment, and pharmaceuticals charged to medical centers","Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52290C,Cleaning supplies,52290D,Cleaning supplies,Records other non-medical supplies charged to medical centers,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52300C,Linen and bedding,52300D,Linen and bedding,Records employee wearing apparel charged to medical centers,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52310C,Other minor equipment,52310D,Other minor equipment,Records other minor equipment charged to medical centers,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52200B,Supplies (non-health),52320C,Other non-medical supplies,52320D,Other non-medical supplies,Records other non-medical supplies charged to medical centers,"Accounting Manual AM-H-576  Medical Centers
+https://policy.ucop.edu/doc/3410236/AM-H576"
+Expense,52000A,Supplies and services,52400B,"Elimination of capitalized supplies, materials and equipment",52400C,"Elimination of capitalized supplies, materials and equipment",52400D,"Elimination of capitalized supplies, materials and equipment",Records elimination of capitalized supplies and materials,"Accounting Manual AM-P-413-3: Investment in Plant-Capitalization and Elimination in current Funds
+https://policy.ucop.edu/doc/3410286/AM-P415-3"
+Expense,52000A,Supplies and services,52400B,"Elimination of capitalized supplies, materials and equipment",52400C,"Elimination of capitalized supplies, materials and equipment",52401D,"Elimination of non-capitalized supplies, materials and equipment",Records elimination of capitalized supplies and materials,"Accounting Manual AM-P-413-3: Investment in Plant-Capitalization and Elimination in current Funds
+https://policy.ucop.edu/doc/3410286/AM-P415-3"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52500C,Capital expense - Land,52500D,Capital expense - Land,"Records expenditure for land, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52510C,Capital expense - Land improvements,52510D,Capital expense - Parking lot improvements,"Records expenditure for parking lot improvements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52510C,Capital expense - Land improvements,52520D,Capital expense - Other land improvements,"Records expenditure for other land improvements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52530C,Capital expense - Infrastructure,52530D,Capital expense - Infrastructure,"Records expenditure for  infrastructure, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52540D,Capital expense - Bldg/Imp: Service concession arrangements,"Records expenditure for building improvements for service concession arrangements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52550D,Capital expense - Bldg/Imp: Student housing facilities,"Records expenditure for student housing facilities, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52560D,Capital expense - Bldg/Imp: Parking structures,"Records expenditure for parking lot structures, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52570D,Capital expense - Bldg/Imp: Leasehold improvements,"Records expenditure for leasehold improvements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52580D,Capital expense - Bldg/Imp: Other,"Records expenditure for other buildings and improvements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52540C,Capital expense - Buildings & improvements,52585D,Capital expense - General improvements,"Records expenditure for general improvements, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52590C,Capital expense - Equipment,52590D,Capital expense - Equipment,"Records expenditure for equipment, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52600C,Capital expense - Software,52600D,Capital expense - Software > $5M,"Records expenditure for software > $5M, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52600C,Capital expense - Software,52610D,Capital expense - Software ? $5M,"Records expenditure for software ? $5M, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52620C,Capital expense -Intangibles,52620D,Capital expense -Intangibles,"Records expenditure for intangibles, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52630C,Capital expense - Libraries and collections,52630D,Capital expense - Libraries and collections,"Records expenditure for libraries and collections, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52640C,Capital expense - Special collections,52640D,Capital expense - Special collections,"Records expenditure for special collections, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,52000A,Supplies and services,52500B,Purchases to be capitalized,52650C,Capital expense - Construction in progress,52650D,Capital expense - Construction in progress,"Records expenditure for construction in progress, which will be reversed and capitalized","Accounting Manual AM -P-415-10   Capitalization of Property, Plant and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53000C,Collection agency fees,53000D,Collection agency fees,Records fees paid to outside collection agencies.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53010C,Consultants and other temporarily contracted staff,53010D,Consultants and other temporarily contracted staff,Records fees paid to management consultants and other temporarily contracted services. Excludes Medical Professionals contracted by the Medical Centers such as Medical Therapists and Registry Nursing Personnel.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53020C,Property management services,53020D,Property management services,Records fees paid to outside property management firms.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53030C,Audit services,53030D,Audit services,Records fees paid to external auditors.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53040C,Advertising - federally unchargeable,53040D,Advertising - federally unchargeable,"Records payments for advertisements , announcements, and legal notices which are not federally chargeable","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53050C,Advertising - federally chargeable,53050D,Advertising - federally chargeable,"Records payments for advertisements , announcements, and legal notices that may be federally charged.","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53060C,Banking & investment manager fees,53060D,Banking & investment manager fees,Records investment manager fees and bank-related fees.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53065C,Investment fees (UCRS/OPEB use only),53065D,Security lending investment expenses (UCRS/OPEB use only),"Records security lending investment fees, rebates, expenses",
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53065C,Investment fees (UCRS/OPEB use only),53066D,Other investment expenses (UCRS/OPEB use only),"Records other investment fees, rebates, expenses",
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53070C,Legal services,53070D,Legal services,Records fees paid to outside counsel and costs of settlements,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",75000C,UCOP Legal support allocation- OGC recharge,75000D,UCOP Legal support allocation- OGC recharge,To record allocation of legal support from UCOP - OGC,
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",75010C,UCOP Legal allocation- external fees and settlements (specific matter) - allocated by OGC,75010D,UCOP Legal allocation- external fees and settlements (specific matter) - allocated by OGC,To allocate external legal fees and settlements from UCOP - OGC,
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53080C,Recruiting services,53080D,Recruiting services,"Records payments for recruiting faculty, clinical, clerical, and administrative professionals.","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53090C,Insurance and licenses,53090D,Insurance - hospital and professional malpractice,Records payments on hospital insurance including professional malpractice insurance,Accounting Manual AM-I-577-55  Insurance: Professional Medical and Hospital Insurance     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53090C,Insurance and licenses,53100D,Insurance - other,"Records insurance expenses for campuses - covers all expenses not related to Hospital and Professional Malpractice.  This includes General Liability Insurance, Employment Practice Liability Program, etc.",Business and Finance Bulletin BUS-81:  Insurance Programs    http://policy.ucop.edu/doc/3520505/BFB-BUS-81
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53090C,Insurance and licenses,53110D,Licenses and taxes (other than on income),Records cost of licenses and taxes not levied against income,
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53090C,Insurance and licenses,75020D,UCOP insurance allocation (BSAS / GAEL),"Records UCOP insurance allocations which include:
+•  Worker's compensation
+•  Professional liability
+•  General liability
+•  Employment pracitices liability
+•  Auto liability
+•  Auto phyiscal damage
+•  Property
+•  Cyber",
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53120C,Student self-insurance program,53120D,GSHIP - self-insurance,Records cost of Graduate Student Health Insurance Program (GSHIP),"Regents Policy 3401: Policy on Student Health and Counseling Centers
+https://regents.universityofcalifornia.edu/governance/policies/3401.html"
+Expense,53000A,Other Operating Expense,53000B,"Business, legal, and insurance services",53120C,Student self-insurance program,53130D,USHIP - self-insurance,Records cost of Undergraduate Student Health Insurance Program (USHIP),"Regents Policy 3401: Policy on Student Health and Counseling Centers
+https://regents.universityofcalifornia.edu/governance/policies/3401.html"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53200C,Facilities construction,53200D,Facilities construction,"Records construction fees paid on owned and leased facilities and resources, including buildings, power lines, roads, walks, and drives.","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53210C,Leases and rentals - building,53210D,Leases and rentals - building,Records leasing and rental fees paid on buildings.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Accounting Manual AM-L-217-11: Accounting and Reporting for Leases and Installment Purchase Contracts
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/L-217-11.pdf"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53210C,Leases and rentals - building,53211D,"Lease rental expense - variable (not included in PV)-land, buildings and improvements","Records lease rental expense - variable (not included in PV)-land, buildings and improvements in accordance with GASB 87",GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53210C,Leases and rentals - building,53212D,"Lease rental expense (fixed and variable if included in PV calc)-land, buildings and improvements","Records lease rental expense (fixed and variable if included in PV calc)-land, buildings and improvements in accordance with GASB 87",GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53210C,Leases and rentals - building,53213D,"Lease rental expense - fixed clearing-land, buildings and improvements","Records lease rental expense - variable fixed clearing-land, buildings and improvements in accordance with GASB 87",GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53220C,Leases and rentals - equipment,53220D,Leases and rentals - equipment,Records leasing and rental fees paid on equipment.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Accounting Manual AM-L-217-11: Accounting and Reporting for Leases and Installment Purchase Contracts
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/L-217-11.pdf"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53220C,Leases and rentals - equipment,53221D,Lease rental expense - variable (not included in PV)-equipment,Records lease rental expense - variable (not included in PV)-equipment in accordance with GASB 87,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53220C,Leases and rentals - equipment,53222D,Lease rental expense (fixed and variable if included in PV calc)-equipment,Records lease rental expense (fixed and variable if included in PV calc)-equipment in accordance with GASB 87,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53220C,Leases and rentals - equipment,53223D,Lease rental expense -fixed clearing-equipment,Records lease rental expense - variable fixed clearing-equipment in accordance with GASB 87,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53230C,Repairs & maintenance,53230D,Repairs & maintenance,"Records expenses related to the repairs and maintenance of equipment, facilities, and vehicles. Includes waste removal and fleet upkeep costs such as fuel expense","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53240C,"Pollution remediation cost, net
+",53240D,Pollution remediation cost,Records cost of pollution remediation as defined in GASB 49.,"Accounting Manual AM-A-200-1:  Accounting and financial Reporting for Pollution Remediation Obligations
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/A-200-1.pdf"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53240C,"Pollution remediation cost, net
+",53250D,Pollution remediation cost recovery-current year,Records pollution remediation cost recovery,"Accounting Manual AM-A-200-1:  Accounting and financial Reporting for Pollution Remediation Obligations
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/A-200-1.pdf"
+Expense,53000A,Other Operating Expense,53200B,"Facilities construction, leasing, and maintenance services",53240C,"Pollution remediation cost, net
+",53260D,Greenhouse gas cap-and-trade,Records Gas Cap-and-Trade cost,"DA 2572 - Delegation of Authority - Participation in California's Cap and Trade Program and Associated Transactions
+https://policy.ucop.edu/_files/da/da2572.pdf"
+Expense,53000A,Other Operating Expense,53300B,Sub-contract services,53300C,First $25K of sub-contract,53300D,First $25K of sub-contract,Records the first $25K paid on for a sub-contracted service,"UCOP Contract & Grant Administration Handbook - Part II.C. Administration of University-sponsored awards and extramural-funded subabwards
+https://www.ucop.edu/research-policy-analysis-coordination/resources-tools/ucop-contracts-and-grants-team/ucop-contracts-and-grants-handbook.html"
+Expense,53000A,Other Operating Expense,53300B,Sub-contract services,53310C,Expense in excess of $25K on sub-contract,53310D,Expense in excess of $25K on sub-contract,Records expenses in excess of $25K paid for a sub-contracted service,"UCOP Contract & Grant Administration Handbook - Part II.C. Administration of University-sponsored awards and extramural-funded subabwards
+https://www.ucop.edu/research-policy-analysis-coordination/resources-tools/ucop-contracts-and-grants-team/ucop-contracts-and-grants-handbook.html"
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53400C,Software maintenance & licenses,53400D,Software maintenance & licenses,"Records payments for purchasing, installing, and maintaining automatic or electronic data processing equipment, including the purchase of license agreements for computer software whose ownership is retained by a supplier","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Business Finance Bulletin BFB-IS-3: Electronic Information Security
+https://policy.ucop.edu/doc/7000543/BFB-IS-3"
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53400C,Software maintenance & licenses,53401D,SBITA expense (fixed and variable if included in PV calc),"Records SBITA expense, under GASB 96, for fixed and variable activities which are included when calculating PV",GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53400C,Software maintenance & licenses,53403D,SBITA expense-variable (not included in PV),"Records SBITA expense, under GASB 96, for variable activities which are not included when calculating PV",GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53400C,Software maintenance & licenses,53404D,Accounts payable - clearing - SBITA,To record A/P clearing associated with GASB 96 activities,GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53410C,Computers and network infrastructure,53410D,Computers and network infrastructure,"Records payments for purchasing and maintaining computers, routers, cables, wireless access points, servers, switches, and backbones","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Business Finance Bulletin BFB-IS-3: Electronic Information Security
+https://policy.ucop.edu/doc/7000543/BFB-IS-3"
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53420C,Telecommunications,53420D,Telecommunications,"Records payments for transmitting correspondence via telecommunication systems, such as telephone services, fax, and mobile communications","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Business Finance Bulletin BFB-IS-3: Electronic Information Security
+https://policy.ucop.edu/doc/7000543/BFB-IS-3"
+Expense,53000A,Other Operating Expense,53400B,IT and Communications Services,53430C,IT accessories and peripherals,53430D,IT accessories and peripherals,"Records costs of Printers, Scanners, Projectors, Screens, Speakers, Receivers, and other Audio/Visual equipment","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43
+
+Business Finance Bulletin BFB-IS-3: Electronic Information Security
+https://policy.ucop.edu/doc/7000543/BFB-IS-3"
+Expense,53000A,Other Operating Expense,53500B,Medical Professional Fees,53500C,Medical professional fees-physicians,53500D,Medical professional fees-physicians,Records medical expenses paid to outside physicians,"Accounting Manual AM-H-217-7:  Health Care Services: Professional Fees
+https://policy.ucop.edu/doc/3410233/AM-H214-7"
+Expense,53000A,Other Operating Expense,53500B,Medical Professional Fees,53510C,Purchased medical services,53510D,Purchased medical services,"Records payments to hospitals and laboratories for medical services not offered by the medical center, such as dialysis","Accounting Manual AM-H-217-7:  Health Care Services: Professional Fees
+https://policy.ucop.edu/doc/3410233/AM-H214-7"
+Expense,53000A,Other Operating Expense,53600B,Travel and transit,53600C,Travel and transit,53600D,Travel and transit,"Records reimbursable travel expenses including meals, hotel, airfare, car rental, mileage, and ground transportation","Business and Finance Bulletin G-28:  Travel Regulations
+https://policy.ucop.edu/doc/3420365/BFB-G-28"
+Expense,53000A,Other Operating Expense,53620B,Entertainment and gifts,53620C,Employee non-cash awards and other gifts,53620D,Employee non-cash awards and other gifts,Records cost of non-cash gifts and awards presented to University employees,Business and Finance Bulletin G-41:  Employee Non-Cash Awards and Other Gifts    http://policy.ucop.edu/doc/3420353/BFB-G-41
+Expense,53000A,Other Operating Expense,53620B,Entertainment and gifts,53630C,Non-employee gifts,53630D,Non-employee gifts,"Records expenses related to gifts presented to non-employees including promotional items; appreciation, recognition, or incentive awards; and/or sympathy gifts",Business and Finance Bulletin G-42:  Gifts Presented to Non-Employees on Behalf of the University    http://policy.ucop.edu/doc/3420354/BFB-G-42
+Expense,53000A,Other Operating Expense,53620B,Entertainment and gifts,53640C,Social and entertainment expense,53640D,Social and entertainment expense,"Records entertainment expenditures, including expenditures for meals or light refreshments and related services (e.g., labor charges, room rental, equipment rental, decorations, flowers, and similar expenditures) incurred in connection with events that are primarily social or recreational activities in support of the University’s mission","Business and Finance Bulletin BUS-79: Expenditures for Business Meetings, Entertainment, and Other Occasions    
+http://policy.ucop.edu/doc/3420364/BFB-BUS-79"
+Expense,53000A,Other Operating Expense,53650B,Meetings and training,53650C,Business meeting expense,53650D,Business meeting expense,"Records business meeting including expenditures for meals or light refreshments and related services (e.g., labor charges, room rental, equipment rental, and similar expenditures) incurred in connection with meetings of employees to conduct official University business such as extended training sessions and business meetings","Business and Finance Bulletin BUS-79: Expenditures for Business Meetings, Entertainment, and Other Occasions    
+http://policy.ucop.edu/doc/3420364/BFB-BUS-79"
+Expense,53000A,Other Operating Expense,53650B,Meetings and training,53660C,Honorarium payments,53660D,Honorarium payments,"Records payments to both UC employees and non-UC employees for activities including special lectures, concerts, participation in special workshops as a guest speaker or panelist, appraisal of articles submitted to the university press or academic publications, and other speaking engagements.","Accounting Manual AM-D-371-35 Disbursements: Honorarium Payments    
+http://policy.ucop.edu/doc/3410219/AM-D371-35"
+Expense,53000A,Other Operating Expense,53650B,Meetings and training,53670C,Conference training,53670D,Conferences and training,Records fees for attending conferences or training activities,"Business and Finance Bulletin G-28:  Travel Regulations
+https://policy.ucop.edu/doc/3420365/BFB-G-28"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53700C,Impairment of land,53700D,Impairment of land,Records impairment of land.,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53705C,Impairment of parking lot improvements,53705D,Impairment of parking lot improvements,Records impairment of land.,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53710C,Impairment of other land improvements,53710D,Impairment of other land improvements,Records impairment of other land  improvements.,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53715C,Impairment of infrastructure,53715D,Impairment of infrastructure,Records impairment of infrastructure,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53720D,Impairment of Bldg/Imp: Service concession Arrangements,Records impairment of Bldg/Imp: Service concession Arrangements,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53725D,Impairment of Bldg/Imp: Student housing facilities,Records impairment of Bldg/Imp: Student housing facilities,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53730D,Impairment of Bldg/Imp: Parking structures,Records impairment of Bldg/Imp: Parking structures,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53735D,Impairment of Bldg/Imp: Leasehold improvements,Records impairment of Bldg/Imp: Leasehold improvements,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53740D,Impairment of Bldg/Imp: Other,Records impairment of Bldg/Imp: Other,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53720C,Impairment of buildings & improvements,53744D,Impairment of general improvements,Records impairment of general improvements ,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53745C,Impairment of Equipment,53745D,Impairment of Equipment,Records impairment of Equipment,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53750C,Impairment of Software,53750D,Impairment of Software > $5M,Records impairment of Software > $5M,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53750C,Impairment of Software,53755D,Impairment of Software ? $5M,Records impairment of Software ? $5M,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53760C,Impairment of Intangibles,53760D,Impairment of Intangibles,Records impairment of Intangibles,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53761C,Impariment of intangibles-finance lease ROU,53761D,Leased Asset Impairment Expense-Intangibles-Finance Lease (ROU)-land,Records impairment of Intangibles - finance lease (ROU) - land,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53761C,Impariment of intangibles-finance lease ROU,53762D,Leased Asset Impairment Expense-Intangibles-Finance Lease (ROU)-buildings and improvements,Records impairment of Intangibles - finance lease (ROU) - buildings and improvements,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53761C,Impariment of intangibles-finance lease ROU,53763D,Leased Asset Impairment Expense-Intangibles-Finance Lease (ROU)-equipment,Records impairment of Intangibles - finance lease (ROU) - equipment,GASB 87 - Leases
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53764C,Impairment of Intangibles  - Cap and trade credits,53764D,Impairment of Intangibles  - Cap and trade credits,Records impairment of Intangibles - Cap and trade credits,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53765C,Impairment of Libraries and Collections,53765D,Impairment of Libraries and Collections,Records impairment of Libraries and Collections,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53766C,Asset impairment expense-Intangibles-subscription asset (SBITA) ,53766D,Asset impairment expense-Intangibles-subscription asset (SBITA) ,Records impairement of intangilbes for SBITA. Under GASB 96,GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53770C,Impairment of Special Collections,53770D,Impairment of Special Collections,Records impairment of Special Collections,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53700B,Impairment of capital assets,53775C,Impairment of contruction in progress,53775D,Impairment of construction in progress,Records impairment of construction in progress,"Accounting Manual AM-P-415-4: Plant Accounting: Investment in Plant-Impairment of Capital Assets
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-4.pdf"
+Expense,53000A,Other Operating Expense,53800B,Facilities and Administration Cost,53800C,F&A - expense,53800D,F&A - expense,Records Facilities and administration overhead costs,
+Expense,53000A,Other Operating Expense,53800B,Facilities and Administration Cost,53810C,F&A - offset recovery,53810D,F&A - offset recovery,Records recovery - facilities and administration,
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53900C,Printing and reproduction services,53900D,Printing and reproduction services,Records cost of printing and reproduction services,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53910C,Freight,53910D,Freight,Records freight expense,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53920C,Royalties,53920D,Royalties,Records royalty expense,"UC Patent Policy
+https://policy.ucop.edu/doc/2500493/PatentPolicy"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53930C,Bad debt expense,53930D,Bad debt expense,Records other bad debt expense,"Accounting Manual AM-R-212-2: Receivables Management
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53940C,Grant payments under BCRP and similar programs,53940D,Grant payments under BCRP and similar programs,Records payments under,"Research Grants Administration Manual
+https://www.ucop.edu/research-grants-program/_files/documents/srp_forms/srp_gam.pdf"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,53950C,Other ,53950D,Other ,Records other operating expenses,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,75030C,UCOP assessment fee,75030D,UCOP assessment fee,Records UCOP Assessment Fee,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,75040C,UC Path allocation,75040D,UC Path allocation,Records UC Path Allocation from UCOP,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,75045C,UCDC Assessment Fee,75045D,UCDC Assessment Fee,Records UCDC assessment fee from UCOP,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,53000A,Other Operating Expense,53900B,Other Operating,75050C,Other UCOP expense allocations - Operating,75050D,Other UCOP expense allocations - Operating,Records UCOP operating expense allocations,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,54000A,Depreciation and Amortization Expense,54000B,Depreciation expense:  Land improvements,54000C,Depreciation Expense: parking lot improvements,54000D,Depreciation expense:  Parking lot improvements,Records depreciation expense for parking lot improvements,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54000B,Depreciation expense:  Land improvements,54010C,Depreciation expense:  Other land improvements,54010D,Depreciation expense:  Other land improvements,Records depreciation expense for other land improvements,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54100B,Depreciation expense:  Infrastructure,54100C,Depreciation expense:  Infrastructure,54100D,Depreciation expense:  Infrastructure,Records depreciation expense for infrastructure,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54200C,Depreciation expense:  Buildings and improvements - Service concession arrangements,54200D,Depreciation expense: Bldg/imp - Service concession arrangements,Records depreciation expense for building and improvements resulting from service concession arrangements,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54210C,Depreciation expense:  Buildings and improvements - student housing facilities,54210D,Depreciation expense: Bldg/Imp -  Student housing facilities,Records depreciation expense for student housing facilities,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54220C,Depreciation expense: Buildings and improvements - Parking structures,54220D,Depreciation expense:  Bldg/imp - Parking structures,Records depreciation expense for parking structures,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54230C,Depreciation expense:  Buildings and improvements - Leasehold improvements,54230D,Depreciation expense:  Bldg/imp - Leasehold improvements,Records depreciation expense for leasehold improvements,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54240C,Depreciation expense:  Buildings and improvements - Other,54240D,Depreciation expense: Bldg/imp - Other,Records depreciation expense for bulding improvements - other,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54200B,Depreciation expense:  Buildings and improvements,54290C,Depreciation expense:  General improvements,54290D,Depreciation expense: General improvements,Records depreciation expense for general improvements,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54300B,Depreciation expense:  equipment,54300C,Depreciation expense:  Equipment,54300D,Depreciation expense:  Equipment,Records depreciation expense for buildings and improvements ,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54400B,Amortization expense:  software,54400C,Amortization expense:  Software,54400D,Amortization expense:  Software > $5M,Records amortization expense for software > $5M,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54400B,Amortization expense:  software,54400C,Amortization expense:  Software,54410D,Amortization expense:  Software ? $5M,Records amortization expense for software ?  $5M,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54500B,Amortization expense:  Intangibles,54500C,Amortization expense:  Intangibles,54500D,Amortization expense:  Intangibles,Records amortization expense for intangibles,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54600B,Depreciation expense:  libraries and collections,54600C,Depreciation expense:  Libraries and collections,54600D,Depreciation expense:  Libraries and collections,Records depreciation expense for libraries and collections,"Accounting Manual AM-P-415-3-1: Plant Accounting: Investment in Plant-Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-3-1.pdf"
+Expense,54000A,Depreciation and Amortization Expense,54700B,Amortization expense: intangibles-finance lease (ROU),54700C,Amortization expense: intangibles-finance lease (ROU),54700D,Amortization expense: intangibles-finance lease (ROU)-land,Records amortization expense: intangibles-finance lease (ROU)-land in accordance with GASB 87,GASB 87 - Leases
+Expense,54000A,Depreciation and Amortization Expense,54700B,Amortization expense: intangibles-finance lease (ROU),54700C,Amortization expense: intangibles-finance lease (ROU),54701D,Amortization expense: intangibles-finance lease (ROU)-buildings and improvements,Records amortization expense: intangibles-finance lease (ROU)-buildings and improvements in accordance with GASB 87,GASB 87 - Leases
+Expense,54000A,Depreciation and Amortization Expense,54700B,Amortization expense: intangibles-finance lease (ROU),54700C,Amortization expense: intangibles-finance lease (ROU),54702D,Amortization expense: intangibles-finance lease (ROU)-equipment,Records amortization expense: intangibles-finance lease (ROU)-equipment in accordance with GASB 87,GASB 87 - Leases
+Expense,54000A,Depreciation and Amortization Expense,54800B,Amortization expense: intangibles-subscription asset (SBITA),54800C,Amortization expense: intangibles-subscription asset (SBITA),54800D,Amortization expense: intangibles-subscription asset (SBITA),Records amortization expense: intangibles-finance SBITA (ROU)-equipment in accordance with GASB 96,GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,55000A,Utilities,55000B,Utilities maintenance and repair,55000C,Utilities maintenance and repair,55000D,Utilities maintenance and repair,"Records payments to external service providers for maintenance and upkeep of utilities delivery system (for example, steam tunnel maintenance)","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,55000A,Utilities,55010B,Natural gas,55010C,Natural gas,55010D,Natural gas,Records the expense paid by UC for natural gas as part of the NGS program. The Department of General Services (DGS) is a State of California dept from which the University purchases all of its natural gas.,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,55000A,Utilities,55020B,Electricity,55020C,Electricity,55020D,Electricity,Records the cost of Electricity paid to external providers,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,55000A,Utilities,55030B,Water and sewer,55030C,Water and sewer,55030D,Water and sewer,Records the cost of Water and Sewer paid to external suppliers,"Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,55000A,Utilities,55040B,Utilities - other,55040C,Utilities - other,55040D,Utilities - other,"Records the cost of Other utilities, such as heating and oil, paid to external suppliers","Business and Finance Bulletin BUS-43: Purchases of goods and Services; Supply Chain Management
+https://policy.ucop.edu/doc/3220485/BFB-BUS-43"
+Expense,56000A,Campus foundation grants,56000B,Campus Foundation Grants,56000C,Campus foundation grants,56000D,Campus foundation grants,Records foundation grants to campus,
+Expense,56100A,Department of Energy Laboratory operating expense,56100B,Department of Energy Laboratory operating expense,56100C,DOE Laboratories expense-other-LBNL,56100D,DOE Laboratories expense-other-LBNL,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56110B,OPEB implicit subsidy-LBNL,56110C,OPEB implicit subsidy-LBNL,56110D,OPEB implicit subsidy-LBNL,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56120B,Employer UC OPEB contribution-LBNL,56120C,Employer UC OPEB contribution-LBNL,56120D,Employer UC OPEB contribution-LBNL,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56130B,UC OPEB ARC adjustment -LBNL,56130C,UC OPEB ARC adjustment -LBNL,56130D,UC OPEB ARC adjustment -LBNL,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56140B,Employer UCRP contribution-LBNL,56140C,Employer UCRP contribution-LBNL,56140D,Employer UCRP contribution-LBNL,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56150B,Employer UCRP contribution-LLNL,56150C,Employer UCRP contribution-LLNL,56150D,Employer UCRP contribution-LLNL,Records expenses of DOE Lab - LLNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56160B,Employer UCRP contribution- terminated contracts,56160C,Employer UCRP contribution- terminated contracts,56160D,Employer UCRP contribution- terminated contracts,Records expenses of DOE Lab - LBNL,
+Expense,56100A,Department of Energy Laboratory operating expense,56170B,UCRP ARC adjustment - DOE Laboratories,56170C,UCRP ARC adjustment - DOE Laboratories,56170D,UCRP ARC adjustment - DOE Laboratories,Records expenses of DOE Lab - LBNL,
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58000C,Interest expense:  commercial paper,58000D,Interest expense - capital financing: Commercial Paper - taxable,Record interest expense on taxable commercial paper used for capital financing,"Accounting Manual AM-P-415-26: Commercial Paper
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-26.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58000C,Interest expense:  commercial paper,58001D,Interest expense - non-capital financing: commercial paper - taxable,Record interest expense on taxable commercial paper used for non-capital financing,"Accounting Manual AM-P-415-26: Commercial Paper
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-26.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58000C,Interest expense:  commercial paper,58010D,Interest expense: Commercial Paper - tax-exempt,Record interest expense on tax exempt commercial paper,"Accounting Manual AM-P-415-26: Commercial Paper
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-26.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58020C,Interest expense: long term debt,58020D,Interest expense: long term debt - capital financing,To record interest expense resulting from long term debt for capital financing,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58020C,Interest expense: long term debt,58021D,Interest expense: long term debt - non-capital financing,To record interest expense resulting from long term debt for non-capital financing,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58020C,Interest expense: long term debt,58022D,Interest expense: Payment of interest between locations,To record interest expense resulting from long term debt - payments between locations,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58030C,Interest expense:  capital leases,58030D,Interest expense:  capital leases,Records interest expense resulting from capital leases,"Accounting Manual AM-L-217-11:  Accounting and Reporting for Leases and Installment Purchase Contracts
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/L-217-11.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58030C,Interest expense:  capital leases,58031D,Interest expense - GASB 87,Record interest expense related to leases recorded under GASB 87,GASB 87 - Leases
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58030C,Interest expense:  capital leases,58032D,Interest expense - GASB 96,Record interest expense related to SBITA recorded under GASB 96,GASB 96 - Subscription-Based Information Technology Arrangements
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58040C,Interest expense: bank loans,58040D,Interest expense: bank loans,Records interest expense resulting from bank loans,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58050C,Interest expense:  interest rate swaps,58050D,Interest expense:  interest rate swaps,Records expenses resulting from interest swaps,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58060C,Interest expense: other borrowings,58060D,Interest expense: other borrowings,Records expenses resulting from other borrowings,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58060C,Interest expense: other borrowings,58061D,Interest expense: amortization of off-the-market hybrid derivative,Records expenses resulting from amortization of off-the-market hybrid derivatives,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58070C,Interest expense:  internal loans,58070D,Interest expense:  internal loans,Record interest expense resulting from internal loans,
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58080C,Interest expense:  amortization,58080D,Amortization of revenue bond premium,Records expenses resulting from amortization of revenue bond premiums,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58080C,Interest expense:  amortization,58090D,Amortization of 3rd party bond premium,Records expenses resulting from amortization of 3rd party bond premiums,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,58080C,Interest expense:  amortization,58100D,Amortization of deferred financing costs,Records amortization of deferred financing costs,"Accounting Manual AM-P-415-14: Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/P-415-14.pdf"
+Expense,58000A,Non-Operating Expense,58000B,Interest Expense,75060C,Interest on internal loans,75060D,Interest on internal loans,Record interest expense resulting from internal loans,
+Expense,58000A,Non-Operating Expense,58300B,Other non-operating expense,58300C,Other non-operating Expense,58300D,Other non-operating Expense,Records other non-operating expenses,
+Expense,58000A,Non-Operating Expense,58300B,Other non-operating expense,58300C,Other non-operating Expense,58301D,Termination gain/loss,Records termination gain/loss for leases recorded under GASB 87,GASB 87 - Leases
+Expense,58000A,Non-Operating Expense,58300B,Other non-operating expense,58300C,Other non-operating Expense,58351D,Return/Early termination fee,Records rturn/early termination fee for leases which are not recorded under GASB 87,
+Expense,58000A,Non-Operating Expense,58300B,Other non-operating expense,58300C,Other non-operating Expense,58352D ,Residual Value Guarantee Expense (not capitalized),Records residual value guarantee expense in accordance to GASB 87,GASB 87 - Leases
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58700C,MC - Maintenance of restricted funds,58700D,MC - Maintenance of restricted funds,Records non-labor related costs to manage restricted grants and donations made to the university. Includes return of monies,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58740C,MC - Physicians' offices and other rentals expense,58740D,MC - Physicians' offices and other rentals expense,Records leasing and rental fees paid on physician offices and other property rentals not otherwise identified,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58750C,MC - Medical Office Building expense,58750D,MC - Medical Office Building expense,Records leasing and rental fees paid on medical office buildings. Includes the Central Billing Office (CBO),
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58760C,MC - Child care services expense (non-employees),58760D,MC - Child care services expense (non-employees),Records child care service expenses for non-employees,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58770C,MC - Family housing expense,58770D,MC - Family housing expense,Records short-term housing expenses for eligible patients and family members,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58780C,MC - Retail operations expense,58780D,MC - Retail operations expense,Records expenses for hospital-owned retail operations,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58790C,MC - Losses on bond retirement,58790D,MC - Losses on bond retirement,Records losses on bond retirements,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58800C,MC - Termination of hedge fund agreements,58800D,MC - Termination of hedge fund agreements,Records losses related to termination of hedge fund agreements,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58810C,MC - Hospital grants portion,58810D,MC - Hospital grants portion,Records return of hospital grant monies,
+Expense,58000A,Non-Operating Expense,58700B,Medical Center non-operating expense,58820C,MC - Other non-operating expenses,58820D,MC - Other non-operating expenses,Record non-operating expenses not otherwise identified,
+Expense,59000A,Suspense Accounts (Placeholder),59000B,Suspense Accounts (Placeholder),59000C,Suspense Accounts (Placeholder),59000D,Suspense Accounts (Placeholder),,
+Expense,59000A,Suspense Accounts (Placeholder),59000B,Suspense Accounts (Placeholder),59000C,Suspense Accounts (Placeholder),99999D,Invalid AGC suspense,To record activity for invalid or missing AGCs on monthly CAF file for campuses submitting in old format.  Account must be cleared by year end.,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73000C,MC Salary and Wages,73000D,MC Salary and Wages,,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73100C,MC Other Employee Benefits,73100D,MC Other Employee Benefits,,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73200C,MC Professional Services,73200D,MC Professional Services,,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73300C,MC Medical Supplies,73300D,MC Medical Supplies,,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73400C,MC Other Supplies and Purchased Services,73400D,MC Other Supplies and Purchased Services,,
+Expense,73000A,Recharge Sales and Services,73000B,Medical Center/Campus Transfer (MC related party transactions),73500C,MC Insurance and other Services,73500D,MC Insurance and other Services,,
+Expense,73000A,Recharge Sales and Services,77000B,Internal Recharge,77000C,Internal Recharge or fund balance transfer Debit (Interdepartmental - w/in an entity),77000D,Internal Recharge or fund balance transfer Debit (Interdepartmental - w/in an entity),Records costs charged to one department for the goods and services provided by another department within the same entity. Or records a fund balance transfer within a location,
+Expense,73000A,Recharge Sales and Services,77000B,Internal Recharge,77500C,Internal Recharge or fund balance transfer Credit (Interdepartmental - within an entity),77500D,Internal Recharge or fund balance transfer Credit (Interdepartmental - within an entity),Records costs charged to one department for the goods and services provided by another department within the same entity.  Or records a fund balance transfer within a location,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78001C,Intercampus recharge debit UCB,78001D,Intercampus recharge debit UCB,Records a recharge debit arising from a recharged activity with UCB campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78002C,Intercampus recharge debit UCSF,78002D,Intercampus recharge debit UCSF,Records a recharge debit arising from a recharged activity with UCSF campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78003C,Intercampus recharge debit UCD,78003D,Intercampus recharge debit UCD,Records a recharge debit arising from a recharged activity with UCD campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78004C,Intercampus recharge debit UCLA,78004D,Intercampus recharge debit UCLA,Records a recharge debit arising from a recharged activity with UCLA campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78005C,Intercampus recharge debit UCR,78005D,Intercampus recharge debit UCR,Records a recharge debit arising from a recharged activity with UCR campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78006C,Intercampus recharge debit UCSD,78006D,Intercampus recharge debit UCSD,Records a recharge debit arising from a recharged activity with UCSD campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78007C,Intercampus recharge debit UCSC,78007D,Intercampus recharge debit UCSC,Records a recharge debit arising from a recharged activity with UCSC campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78008C,Intercampus recharge debit UCSB,78008D,Intercampus recharge debit UCSB,Records a recharge debit arising from a recharged activity with UCSB campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78009C,Intercampus recharge debit UCI,78009D,Intercampus recharge debit UCI,Records a recharge debit arising from a recharged activity with UCI campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78010C,Intercampus recharge debit UCM,78010D,Intercampus recharge debit UCM,Records a recharge debit arising from a recharged activity with UCB campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78011C,Intercampus recharge debit UCOP,78011D,Intercampus recharge debit UCOP,Records a recharge debit arising from a recharged activity with UCB campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78012C,Intercampus recharge debit ANR,78012D,Intercampus recharge debit ANR,Records a recharge debit arising from a recharged activity with UCB campus,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78501C,Intercampus recharge credit UCB,78501D,Intercampus recharge credit UCB,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78502C,Intercampus recharge credit UCSF,78502D,Intercampus recharge credit UCSF,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78503C,Intercampus recharge credit UCD,78503D,Intercampus recharge credit UCD,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78504C,Intercampus recharge credit UCLA,78504D,Intercampus recharge credit UCLA,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78505C,Intercampus recharge credit UCR,78505D,Intercampus recharge credit UCR,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78506C,Intercampus recharge credit UCSD,78506D,Intercampus recharge credit UCSD,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78507C,Intercampus recharge credit UCSC,78507D,Intercampus recharge credit UCSC,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78508C,Intercampus recharge credit UCSB,78508D,Intercampus recharge credit UCSB,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78509C,Intercampus recharge credit UCI,78509D,Intercampus recharge credit UCI,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78510C,Intercampus recharge credit UCM,78510D,Intercampus recharge credit UCM,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78511C,Intercampus recharge credit UCOP,78511D,Intercampus recharge credit UCOP,Records costs charged to one University department for the goods and services provided by another University department.,
+Expense,73000A,Recharge Sales and Services,78000B,Intercampus Recharge,78512C,Intercampus recharge credit ANR,78512D,Intercampus recharge credit ANR,Records costs charged to one University department for the goods and services provided by another University department.,

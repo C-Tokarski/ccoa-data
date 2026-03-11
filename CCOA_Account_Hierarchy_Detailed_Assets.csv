@@ -1,0 +1,433 @@
+Account Category,Level A Value,Level A Title,Level B Value,Level B Title,Level C Value,Level C Title,Level D Value,Level D Title,Description,Resources/Policy Information
+Assets,10000A,Current Assets,10000B,Cash,10000C,Bank accounts,10000D,Bank accounts,Records all cash balances held in demand deposit accounts.  ,"Accounting Manual C-173: Cash Controls   http://policy.ucop.edu/doc/3410197/AM-C173 
+
+Business Finance Bulletin BUS-49: Policy for Handling Cash and Cash Equivalents   http://policy.ucop.edu/doc/3420337/BFB-BUS-49"
+Assets,10000A,Current Assets,10000B,Cash,10100C,Petty cash and other,10100D,Petty cash and other,Records all petty cash balances and other cash balances (e.g. credit card clearing; due to/due from; etc.),"Accounting Manual C-173: Cash Controls   http://policy.ucop.edu/doc/3410197/AM-C173 
+
+Business Finance Bulletin BUS-49: Policy for Handling Cash and Cash Equivalents   http://policy.ucop.edu/doc/3420337/BFB-BUS-49"
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10201D,Financial control - UCB,"Records amounts due to/due from UCB, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10202D,Financial control - UCSF,"Records amounts due to/due from UCSF, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10203D,Financial control - UCD,"Records amounts due to/due from UCD, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10204D,Financial control - UCLA,"Records amounts due to/due from UCLA, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10205D,Financial control - UCR,"Records amounts due to/due from UCR, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10206D,Financial control - UCSD,"Records amounts due to/due from UCSD, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10207D,Financial control - UCSC,"Records amounts due to/due from UCSC, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10208D,Financial control - UCSB,"Records amounts due to/due from UCSB, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10209D,Financial control - UCI,"Records amounts due to/due from UCI, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10210D,Financial control - UCM,"Records amounts due to/due from UCM, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10211D,Financial control - UCOP,"Records amounts due to/due from UCOP, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10000B,Cash,10200C,Financial control,10212D,Financial control - ANR,"Records amounts due to/due from UCOP, invested in STIP/TRIP.  Consolidated Financial Control balances should net to -0- for all UC entities combined.",Accounting Manual F-351:  Financial Control Accounts     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx 
+Assets,10000A,Current Assets,10500B,Short-term investments,10500C,"Short-term investments, current portion",10500D,"Short-term investments, current portion","Records fair value of investment in securities with maturity dates less than one year.  This includes highly liquid cash equivalents, equity and debt securities, commercial paper, mortgage loans, misc. loans and contracts, etc.  Amount is offset by fund balance of funds held for others (i.e. foundation/agency)","Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10600B,Investment of cash collateral,10600C,"Securities lending, current portion",10600D,"Securities lending, current portion","Record investment of cash collateral received in securities lending arrangement, with maturities less than one year","Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10700B,Investments held by trustees,10700C,"Self-insurance, current portion",10700D,"Self-insurance, current portion",Record fair value of investments maintained in a trust for the administration of self insured programs,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10700B,Investments held by trustees,10710C,"Long-term debt, current portion",10710D,"Long-term debt, current portion",Record investments held by trustees for future payment of principal and interest  in accordance with certain indentures and long term debt requirements. ,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10700B,Investments held by trustees,10720C,"Capital, current portion",10720D,"Capital, current portion",Record amount retained by State of California on deposit  from sale of lease-revenue bonds used for capital projects,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10700B,Investments held by trustees,10730C,"Other investments held by trustees, current portion",10730D,"Other investments held by trustees, current portion - unspent",Record amount other investments held by trustees,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,10700B,Investments held by trustees,10730C,"Other investments held by trustees, current portion",10731D,"Other investments held by trustees, current portion - spent",Record amount other investments held by trustees,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12000C,Tuition and fees,12000D,"Student tuition and fees, accounts receivable","Records amounts due from students  tuition, student services fees and campus based fees.","Accounting Manual R212-2  Receivables Management      
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12000C,Tuition and fees,12080D,Student tuition and fees - allowance for uncollectible,"Records uncollectible balance of outstanding receivable resulting from tuition, student services fees and campus based fees","Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12100D,Federal appropriations receivable,Records receivable due from federal appropriations,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12110D,Federal Appropriations - allowance for uncollectable,Records uncollectible balance of outstanding receivable for federal appropriations,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12120D,Federal contracts and grants receivable,Records receivable due from federal government for externally funded sponsored research,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12160D,Federal contracts and grants - allowance for uncollectible,Records uncollectible balance of outstanding receivable for federally funded sponsored research,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12170D,Pell grants receivable,Records receivable from federal government for Pell Grant monies granted to UC undergraduate students based on financial need.,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12100C,Federal,12180D,Build America bond interest subsidies receivable,Records receivable for subsidy granted by federal government on certain taxable bonds identified as Build American Bonds (BABs).  The BABs were introduced in 2009 as part of the American Recovery and Reinvestment Act.,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12200C,State,12200D,"State appropriations - educational and operating activities, receivables",Records receivable from State of California for claimed reimbursement of general support expenditures.,Accounting Manual S717:  State Claims    http://policy.ucop.edu/doc/3410302/AM-S717
+Assets,10000A,Current Assets,12000B,Accounts receivable,12200C,State,12210D,State appropriations - educational and operating activities - allowance for uncollectible,Records uncollectible balance of outstanding receivable from State of California for claimed reimbursement of general support expenditures.,Accounting Manual S717:  State Claims    http://policy.ucop.edu/doc/3410302/AM-S717
+Assets,10000A,Current Assets,12000B,Accounts receivable,12200C,State,12220D,"State appropriations - capital, receivables","Records receivable from State of California for state-funded capital outlay appropriations, expenditures and encumbrances.",Accounting Manual P-415-71    Plant Accounting: State Capital Projects     http://policy.ucop.edu/doc/3410296/AM-P415-71
+Assets,10000A,Current Assets,12000B,Accounts receivable,12200C,State,12240D,"State contracts and grants, receivables",Records receivable due from State of California for externally funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12200C,State,12280D,State contracts and grants - allowance for uncollectible,Records uncollectible balance of outstanding receivable for California funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12400C,Local,12400D,Local contracts and grants receivables,Records receivable due from Local Governments for externally funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12400C,Local,12430D,Local contracts and grants - allowance for uncollectible,Records uncollectible balance of outstanding receivable for Local Government funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12450C,Private contracts and grants,12450D,Private contracts and grants receivable,Records receivable due from Private Organization (i.e. non-governmental) for externally funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12450C,Private contracts and grants,12480D,Private contracts and grants - allowance for uncollectible,Records uncollectible balance of outstanding receivable for Private Organization (i.e. non-governmental) funded sponsored research,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12500C,Medical Centers - Patient  Accounts,12500D,"Patient account receivables, net of contractual allowance","Records patient receivables, both billed and unbilled, and adjusted for contractual allowance  ","Accounting Manual H-576-60    Medical Centers: Patient Accounts Receivable
+https://policy.ucop.edu/doc/3410243/AM-H576-60"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12500C,Medical Centers - Patient  Accounts,12560D,Patient account receivables - allowance for uncollectible,Records patient receivables allowance for bad debt,"Accounting Manual H-576-60    Medical Centers: Patient Accounts Receivable
+https://policy.ucop.edu/doc/3410243/AM-H576-60"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12600C,Medical centers - third-party payor settlements,12600D,3rd party reimbursement - Medi-Cal,Records outstanding receivable from Medi-Cal related to patient services,"Accounting Manual H-576-60    Medical Centers: Patient Accounts Receivable
+https://policy.ucop.edu/doc/3410243/AM-H576-60"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12600C,Medical centers - third-party payor settlements,12620D,3rd party reimbursement - Medicare,Records outstanding receivable from Medicare related to patient services,"Accounting Manual H-576-60    Medical Centers: Patient Accounts Receivable
+https://policy.ucop.edu/doc/3410243/AM-H576-60"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12600C,Medical centers - third-party payor settlements,12640D,3rd party reimbursement - Tricare & other,"Records outstanding receivable from Tricare and other 3rd party payors, related to patient services","Accounting Manual H-576-60    Medical Centers: Patient Accounts Receivable
+https://policy.ucop.edu/doc/3410243/AM-H576-60"
+Assets,10000A,Current Assets,12000B,Accounts receivable,12650C,Educational activities: medical/clinical ,12650D,Medical/clinical professional fees receivable,Record receivable from professional medical fee billing (both patient and non-patient care).,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12650C,Educational activities: medical/clinical ,12670D,Medical/clinical professional fees - contractual allowances,"Record reduction in professional medical fee receivable, other than bad debt",Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12650C,Educational activities: medical/clinical ,12690D,Medical/clinical professional fees - allowance for uncollectible,Record reduction in professional medical fee receivable resulting from bad debt.,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12700C,Educational activities: non-medical,12700D,Educational professional fees,"Record receivable from non-tuition/fee sales and services of educational activities.  This may include publication sales, ticket sales for education activities, research/curatorial services, testing services, etc.",Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12700C,Educational activities: non-medical,12720D,Educational professional fees - allowance for uncollectible,Record reduction in receivable from non-tuition/fee sales resulting from bad debt,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12700C,Educational activities: non-medical,12730D,Other educational activities  receivables ,"Record receivable for other educational activities, including Cafeteria, etc.",Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12750C,Auxiliary activity,12750D,Auxiliary fees receivable,Record receivable from Auxiliary activities.  Related revenue is recorded as Sales and Services - Auxiliary,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12750C,Auxiliary activity,12780D,Auxiliary fees - allowance for uncollectible,Records uncollectible balance of outstanding receivable for Auxiliary activity,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12800C,Investments,12800D,Interest & dividends receivable,Record receivable from investment income activities.,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12800C,Investments,12820D,Commercial paper receivable,Record receivable generated when issuing commercial paper,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12800C,Investments,12830D,Securities sold - sales,Record receivable related to the sale of investments. ,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12800C,Investments,12840D,Securities sold - settlements,Record reduction of receivable resulting from settlement of an investment sold.,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12800C,Investments,12845D,Interfund receivable for investments (UCRS/OPEB only),Record interfund receivable for investments related to pension or OPEB activity,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12850C,Related party Receivables,12850D,UCRHBT - Payments-Settlements,Record receivable from UC Retiree Health Benefit Trust,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12850C,Related party Receivables,12851D,UCRHBT - Receipts,Record receivable from UC Retiree Health Benefit Trust,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12900D,"Other receivables, current portion","Record Other Accounts Receivables, including amounts arising from Service Concession arrangements, Pollution Remediation Obligation Recovery, etc.",Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12910D,"Other receivables-leases, current portion",Record Other Accounts Receivables from leases recorded in accordance with GASB 87,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12911D,Accrued interest-leases,Record accrued interest from leases recorded in accordance with GASB 87,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12950D,Other receivables - allowance for uncollectible,Record reduction in Other Accounts Receivable resulting from bad debt.  ,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12955D,Other receivables - commerical paper discount,Record commercial paper discount,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12960D,Other receivables - commerical paper trades,Record commercial paper trades,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12965D,Other receivables - commerical paper settlements,Record commercial paper settlements,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12900C,Other Receivables,12970D,Other receivables - rebates,Record commercial paper settlements,Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12990D,Contributions receivables - due from UC,Record contributions receivable from UC,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12991D,Contributions receivables - due from Fidelity,Record contributions receivable from Fidelity,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12992D,Contributions receivables - due from other,Record contributions receivable from Other,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12993D,Contributions receivables - due from state (deferral),Record contributions receivable from State,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12994D,Contributions receivables - due from Hastings,Record contributions receivable from Hastings,
+Assets,10000A,Current Assets,12000B,Accounts receivable,12990C,Contributions receivable (UCRS/OPEB only),12995D,Insurance reserve receivable,Record insurance reserve receivable,
+Assets,10000A,Current Assets,13100B,Pledges Receivable - Current Portion,13100C,Pledges Receivable,13100D,"Gifts and pledges - operating, current portion",Records unconditional pledge of private non-capital gifts to University expected to be received within the next year.  The receivable and related revenue is recognized when all of the eligibility requirements are met.,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,10000A,Current Assets,13100B,Pledges Receivable - Current Portion,13100C,Pledges Receivable,13110D,"Gifts and pledges - capital, current portion",Records unconditional pledge of private capital gifts to University expected to be received within the next year.   The receivable and related revenue is recognized when all of the eligibility requirements are met.,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,10000A,Current Assets,13100B,Pledges Receivable - Current Portion,13120C,Pledges - Allowance for uncollectible,13120D,Pledges - Allowance for uncollectible,Records reduction in pledge receivable resulting anticipated uncollectible balance.,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,10000A,Current Assets,13300B,Notes and mortgages receivable - current portion,13300C,"Mortgages  receivable, current portion",13300D,"Mortgages  receivable, current portion","Records mortgages receivable from  home mortgage program, primarily made to faculty and senior staff.  These amounts are due within one year.","F-117-73 Supplemental Home Loan Program     http://policy.ucop.edu/doc/3410228/AM-F117-73
+ Accounting Manual S-772-12 Student Aid Loan Fund   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,10000A,Current Assets,13300B,Notes and mortgages receivable - current portion,13330C,"Mortgages receivable - allowance for uncollectible, current portion",13330D,"Mortgages receivable - allowance for uncollectible, current portion","Records uncollectible balance associated with from  home mortgage program, primarily made to faculty and senior staff.  These amounts are due within one year.","F-117-73 Supplemental Home Loan Program     http://policy.ucop.edu/doc/3410228/AM-F117-73
+ Accounting Manual S-772-12 Student Aid Loan Fund   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,10000A,Current Assets,13300B,Notes and mortgages receivable - current portion,13340C,"Notes receivable, current portion",13340D,"Notes receivable, current portion",Records outstanding receivable associated with from  loan program associated with student borrowing. These amounts are due within one year.,"F-117-73 Supplemental Home Loan Program     http://policy.ucop.edu/doc/3410228/AM-F117-73
+ Accounting Manual S-772-12 Student Aid Loan Fund   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,10000A,Current Assets,13300B,Notes and mortgages receivable - current portion,13350C,"Notes receivable - allowance for uncollectible, current portion",13350D,"Notes receivable - allowance for uncollectible, current portion",Records uncollectible balance associated with from  loan program associated with student borrowing. ,"F-117-73 Supplemental Home Loan Program     http://policy.ucop.edu/doc/3410228/AM-F117-73
+ Accounting Manual S-772-12 Student Aid Loan Fund   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,10000A,Current Assets,13500B,Inventory,13500C,Inventory - auxiliaries,13500D,Inventory - auxiliaries,"To record cost of supplies and merchandise held for resale, resulting from auxiliary activities","Accounting Manual I-581 Inventories      http://policy.ucop.edu/doc/3410250/AM-I581  
+
+Business Finance Bulletin BUS-54    Operating Guidelines for University Supply Inventories    http://policy.ucop.edu/doc/3220481/BFB-BUS-54"
+Assets,10000A,Current Assets,13500B,Inventory,13600C,Inventory - other,13600D,Inventory - other,"To record cost of supplies and merchandise held for resale, resulting from auxiliary activities","Accounting Manual I-581 Inventories      http://policy.ucop.edu/doc/3410250/AM-I581  
+
+Business Finance Bulletin BUS-54    Operating Guidelines for University Supply Inventories    http://policy.ucop.edu/doc/3220481/BFB-BUS-54"
+Assets,10000A,Current Assets,13700B,DOE Laboratories,13700C,DOE Laboratories,13700D,DOE Laboratories,"Records receivable from DOE for current and future costs associated with the national laboratories, including pension and retiree health obligations.",Accounting Manual R212-2  Receivables Management       https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf
+Assets,10000A,Current Assets,14000B,Other Current Assets,14000C,Prepaid expenses,14000D,Prepaid expenses,To record prepaid expenses,
+Assets,10000A,Current Assets,14000B,Other Current Assets,14010C,Deferred cost of issuance,14010D,Deferred cost of issuance,To Record cost of bond issuance to be amortized over the life of the bond (per GASB - only insurance cost),"Accounting Manual P-415-14   Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,10000A,Current Assets,14000B,Other Current Assets,14020C,Other Current Assets,14020D,Other Current Assets,To record other current assets,
+Assets,10000A,Current Assets,14000B,Other Current Assets,14050C,Cost of issuance holding account,14050D,Cost of Issuance holding account,To record cost of issuance holding account,
+Assets,15000A,Non Current Assets,15000B,Restricted assets,15000C,Deposits held for hospital construction,15000D,Deposits held for hospital construction,To record restricted medical center assets representing deposits held for hospital construction,"Accounting Manual H-576-62   Hospitals: Plant Asset Accounting
+https://policy.ucop.edu/doc/3410245/AM-H576-62"
+Assets,15000A,Non Current Assets,15000B,Restricted assets,15010C,Donor funds,15010D,Donor funds,To record restricted medical center assets representing donor funds,
+Assets,15000A,Non Current Assets,15100B,Investments ,15100C,Investment pools,15100D,STIP,Records STIP investment pool activity for shareholders,"Regents Policy 6109: Short Term Investment Pool Investments Guidelines 
+http://www.ucop.edu/investment-office/_files/invpol/STIP_Investment_Guidelines.pdf"
+Assets,15000A,Non Current Assets,15100B,Investments ,15100C,Investment pools,15110D,TRIP,Records BGP investment pool activity for shareholders,"Regents Policy 6109: Short Term Investment Pool Investments Guidelines 
+http://www.ucop.edu/investment-office/_files/invpol/STIP_Investment_Guidelines.pdf"
+Assets,15000A,Non Current Assets,15100B,Investments ,15100C,Investment pools,15120D,BGP,Records TRIP investment pool activity for shareholders,"Regents Policy 6109: Short Term Investment Pool Investments Guidelines 
+http://www.ucop.edu/investment-office/_files/invpol/STIP_Investment_Guidelines.pdf"
+Assets,15000A,Non Current Assets,15100B,Investments ,15100C,Investment pools,15130D,GEP,Records GEP investment pool activity for shareholders,"Regents Policy 6109: Short Term Investment Pool Investments Guidelines 
+http://www.ucop.edu/investment-office/_files/invpol/STIP_Investment_Guidelines.pdf"
+Assets,15000A,Non Current Assets,15100B,Investments ,15100C,Investment pools,15140D,EIP,Records EIP investment pool activity for shareholders,"Regents Policy 6109: Short Term Investment Pool Investments Guidelines 
+http://www.ucop.edu/investment-office/_files/invpol/STIP_Investment_Guidelines.pdf"
+Assets,15000A,Non Current Assets,15100B,Investments ,15150C,"Investment securities, noncurrent portion",15150D,"Investment securities, noncurrent portion","Records fair value of investment in securities with maturity date of one year or more.  This includes equity and debt securities, commercial paper, mortgage loans, misc. loans and contracts, etc.  Amount is offset by fund balance of funds held for others (i.e. foundation/agency)","Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15100B,Investments ,15150C,"Investment securities, noncurrent portion",15151D,"Investment securities, fair value adjustment (OPEB/UCRS Only)",Records fair value adjustment for OPEB/UCRS securities,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15100B,Investments ,15160C,"Mortgage loans, noncurrent portion",15160D,"Mortgage loans, noncurrent portion",Record fair value of investment in mortgage loans with maturity greater than one year,Accounting Manual E-525:  Endowment and Similar Funds    http://policy.ucop.edu/doc/3410224/AM-E525
+Assets,15000A,Non Current Assets,15100B,Investments ,15170C,"Derivatives, noncurrent portion",15170D,"Derivatives, noncurrent portion","Records fair value of derivative investments with maturity dates of one year or greater.  These include futures, forward contracts, foreign currency exchange contracts, stock rights and warrants, options and swaptions, etc.","Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15100B,Investments ,15180C,"Other investments, noncurrent portion",15180D,"Other investments, noncurrent portion",Records fair value of all other investments,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15400B,Investments of Cash Collateral,15400C,"Investment of cash collateral, noncurrent portion",15400D,"Investment of cash collateral, noncurrent portion","Record investment of cash collateral received in securities lending arrangement, with maturities of one year or more","Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15400B,Investments of Cash Collateral,15410C,Contra investment of cash collateral - foundations,15410D,Contra investment of cash collateral - foundations,Record contra investment representing cash collateral held by UC on behalf of the foundations,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15500B,Investments Held By Trustees,15500C,"Self insurance, noncurrent portion",15500D,"Self insurance, noncurrent portion",Record fair value of investments maintained in a trust for the administration of self insured programs,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15500B,Investments Held By Trustees,15510C,"Long-term debt, noncurrent portion",15510D,"Long-term debt, noncurrent portion",Record investments held by trustees for future payment of principal and interest  in accordance with certain indentures and long term debt requirements. ,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15500B,Investments Held By Trustees,15520C,"Capital projects, noncurrent portion",15520D,"Capital projects, noncurrent portion",Record amount retained by State of California on deposit  from sale of lease-revenue bonds used for capital projects,"Accounting Manual I-582: Investments and Investment Income
+https://policy.ucop.edu/doc/3410251/AM-I582"
+Assets,15000A,Non Current Assets,15600B,Pledges Receivable,15600C,"Pledges receivable - operating, noncurrent portion",15600D,"Pledges receivable - operating, noncurrent portion",Records present value of unconditional pledge of private non-capital gifts to University expected to be received in one year or more ,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,15000A,Non Current Assets,15600B,Pledges Receivable,15610C,"Pledges receivable - capital, noncurrent portion",15610D,"Pledges receivable - capital, noncurrent portion",Records present value of unconditional pledge of private capital gifts to University expected to be received in one year or more,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,15000A,Non Current Assets,15600B,Pledges Receivable,15620C,Pledges discount,15620D,Pledges discount,To record reduction in Pledge Receivable representing a discount ,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,15000A,Non Current Assets,15600B,Pledges Receivable,15630C,Pledges - allowance for uncollectible,15630D,Pledges - allowance for uncollectible,Records estimated uncollectible pledge balance,Accounting Manual G-327-66:  Recording of Pledges    http://policy.ucop.edu/doc/3410232/AM-G327-66
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15700C,"Mortgages receivable - mortgages issued, noncurrent portion",15700D,"Mortgages receivable - mortgages issued, noncurrent portion","Records  Mortgages Receivable from  for home mortgage loans, primarily made to faculty.  These amounts are due in one year or more.",Regents Policy 5306:  Policy on University of California Supplemental Home Loan Program    http://regents.universityofcalifornia.edu/governance/policies/5306.html
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15710C,"Mortgages receivable - collections, noncurrent portion",15710D,"Mortgages receivable - collections, noncurrent portion","Records  Mortgages Receivable from  for home mortgage loans, primarily made to faculty.  These amounts are due in one year or more.",Regents Policy 5306:  Policy on University of California Supplemental Home Loan Program    http://regents.universityofcalifornia.edu/governance/policies/5306.html
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15720C,"Mortgages receivable - allowance for uncollectible, noncurrent portion",15720D,"Mortgages receivable - allowance for uncollectible, noncurrent portion",To record reduction in mortgage receivable resulting from bad debt,Regents Policy 5306:  Policy on University of California Supplemental Home Loan Program    http://regents.universityofcalifornia.edu/governance/policies/5306.html
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15730C,"Notes receivable  - notes issued, noncurrent portion",15730D,"Notes receivable  - notes issued, noncurrent portion",Records Notes Receivable from loans made to students with a maturity date of one year or more,Accounting Manual S-772-12: Loan Fund Accounting   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15740C,"Notes receivable  - collections, noncurrent portion",15740D,"Notes receivable  - collections, noncurrent portion",Records Notes Receivable from loans made to students with a maturity date of one year or more,Accounting Manual S-772-12: Loan Fund Accounting   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Assets,15000A,Non Current Assets,15700B,Notes & Mortgages Receivable,15750C,"Notes receivable - allowance for uncollectible, noncurrent portion",15750D,"Notes receivable - allowance for uncollectible, noncurrent portion",To record reduction in Notes Receivable resulting from bad debt,Accounting Manual S-772-12: Loan Fund Accounting   https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Assets,15000A,Non Current Assets,15810B,Intangibles-subscription asset (SBITA),15810C,Intangibles-subscription asset (SBITA),15810D,Intangibles-subscription asset (SBITA),To record right of use asset (ROU)  according to GASB 96,GASB 96 - Subscription-Based Information Technology Agreements
+Assets,15000A,Non Current Assets,15810B,Intangibles-subscription asset (SBITA),15820C,Accumulated amortization: intangibles subscription asset (SBITA),15820D,Accumulated amortization: intangibles subscription asset (SBITA),To record accumulated amortization of SBITA ROU resulting from GASB 96,GASB 96 - Subscription-Based Information Technology Agreements
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15910C,Intangibles - finance lease (ROU),15910D,Intangibles - finance lease (ROU) - Land,To record right of use asset - land,GASB 87 - Leases
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15910C,Intangibles - finance lease (ROU),15911D,Intangibles - finance lease (ROU) - buildings and improvements,To record right of use asset - buildings and improvements,GASB 87 - Leases
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15910C,Intangibles - finance lease (ROU),15912D,Intangibles - finance lease (ROU) - equipment,To record right of use asset - equipment,GASB 87 - Leases
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15920C,Accumulated amortization - intangibles - finance lease (ROU),15920D,Accumulated amortization - intangibles - finance lease (ROU) - Land,To record accumulated amoritization right of use asset - land,GASB 87 - Leases
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15920C,Accumulated amortization - intangibles - finance lease (ROU),15921D,Accumulated amortization - intangibles - finance lease (ROU) - buildings and improvements,To record amortization of right of use asset - buildings and improvements,GASB 87 - Leases
+Assets,15000A,Non Current Assets,15910B,Intangibles - finance lease (ROU),15920C,Accumulated amortization - intangibles - finance lease (ROU),15922D,Accumulated amortization - intangibles - finance lease (ROU) - equipment,To record amortization of right of use asset - equipment,GASB 87 - Leases
+Assets,15000A,Non Current Assets,16000B,Capital assets,16000C,Land,16000D,Land,"To record cost of land acquired by purchase, or fair value of land donated,  used in support of the university's mission.","Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16100C,Land improvements,16100D,Parking lot improvements,To record cost of improvements to land used for parking.,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16100C,Land improvements,16110D,Other land improvements,"To record cost of other improvements to land used in operations, other than parking","Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16140C,Infrastructure,16140D,Infrastructure,"To record cost of infrastructure resulting from land improvements.  This includes expenditures for electric, water and gas lines; roads, streets, gutters; fiber optic and telephone distribution systems; signage; etc.","Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16200D,Buildings and improvements: service concession arrangements,To record cost of buildings and improvements associated with 3rd party activities,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16210D,Student housing facilities,To record cost of Student Housing Facilities and related improvements,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16220D,Parking structures,To record cost of parking structures,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16230D,Leasehold improvements,To record cost of leasehold improvements,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16240D,Buildings and improvements: other,To record cost of other buildings and improvements,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16200C,Buildings and improvements,16290D,General improvements,To record cost of general improvements,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16300C,Equipment,16300D,Equipment,To record cost of movable equipment,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16310C,Software,16310D,Software > $5M,To record cost of software greater than $5M,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16310C,Software,16315D,Software < or = $5M,To record cost of software equal to or less than $5M,"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16320C,Intangibles,16320D,Intangibles,To record cost of intangibles,"Accounting Manual P-415-7 Plant Accounting: Accounting and financial reporting for Intangible Assets
+https://policy.ucop.edu/doc/3410295/AM-P415-7"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16320C,Intangibles,16321D,Intangibles - Cap and trade credits,To record cost of intangibles for Cap and Trade credits,"Accounting Manual P-415-7 Plant Accounting: Accounting and financial reporting for Intangible Assets
+https://policy.ucop.edu/doc/3410295/AM-P415-7"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16330C,Libraries and collections,16330D,Libraries and collections,To record cost of libraries and collections,"Accounting Manual L-316-11 Libraries and collections:  Capitalization
+https://policy.ucop.edu/doc/3410253/AM-L316-11"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16340C,Special collections,16340D,Special collections,To record cost of special collections,"Accounting Manual L-316-11 Libraries and collections:  Capitalization
+https://policy.ucop.edu/doc/3410253/AM-L316-11"
+Assets,15000A,Non Current Assets,16000B,Capital assets,16350C,Construction in progress,16350D,Construction in progress,To record cost of Construction In progress (CIP),"Accounting Manual P-415-10 Capitalization of Property, Plant, and Equipment
+https://policy.ucop.edu/doc/3410279/AM-P415-10
+
+Accounting Manual P-415-3-2  Plant Accounting: Investment in Plant - Disposals, Write-Offs, and Gains and Losses
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16500C,Accumulated depreciation - land improvements,16500D,Accumulated depreciation - parking lot Improvements,To record accumulated depreciation for parking lot improvements,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16500C,Accumulated depreciation - land improvements,16510D,Accumulated depreciation - other land improvements,To record accumulated depreciation for other land improvements,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16550C,Accumulated depreciation - infrastructure,16550D,Accumulated depreciation - infrastructure,To record accumulated depreciation in other land improvements,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16600D,Accumulated depreciation - buildings and improvements: service concession arrangements,To record accumulated depreciation in hospital buildings,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16610D,Accumulated depreciation - student housing facilities,To record accumulated depreciation in student housing facilities,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16620D,Accumulated depreciation - parking structures,To record accumulated depreciation in employee housing facilities,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16630D,Accumulated depreciation - leasehold improvements,To record accumulated depreciation in fixed equipment,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16640D,Accumulated depreciation - buildings and improvements: other,To record accumulated depreciation in other buildings and improvements,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16600C,Accumulated depreciation - buildings and improvements,16690D,Accumulated depreciation - general improvements,To record accumulated depreciation in general improvements,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16700C,Accumulated depreciation - equipment,16700D,Accumulated depreciation - equipment,To record accumulated depreciation in equipment,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16710C,Accumulated depreciation - software,16710D,Accumulated depreciation - software >$5M,To record accumulated depreciation in software greater than $5M,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16710C,Accumulated depreciation - software,16715D,Accumulated depreciation - software < or = $5M,To record accumulated depreciation in software equal to or less than $5M,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16720C,Accumulated Depreciation - intangibles,16720D,Accumulated depreciation - intangibles,To record accumulated depreciation in intangibles,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16500B,Accumulated depreciation,16730C,Accumulated depreciation - libraries and collections,16730D,Accumulated depreciation - libraries and collections,To record accumulated depreciation in libraries and collections,"Accounting Manual P-415-3.1   Plant Accounting: Investment in Plant - Depreciation
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,16800B,"DOE receivables, noncurrent portion",16800C,"DOE receivables, noncurrent portion",16800D,"DOE receivables, noncurrent portion (UCRP)",Record noncurrent portion of DOE receivable (UCRP),"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,15000A,Non Current Assets,16800B,"DOE receivables, noncurrent portion",16800C,"DOE receivables, noncurrent portion",16810D,"DOE receivables, noncurrent portion (OPEB)",Record noncurrent portion of DOE receivable (OPEB),"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,15000A,Non Current Assets,17000B,"Noncurrent accounts receivable, noncurrent portion",17000C,"Other receivables, noncurrent portion",17000D,"Other receivables, noncurrent portion",To record non-current receivable from other sources,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,15000A,Non Current Assets,17000B,"Noncurrent accounts receivable, noncurrent portion",17000C,"Other receivables, noncurrent portion",17025D,"Lease receivables, noncurrent",To record non-current receivable resulting from recording leases in accordances with GASB 87,"Accounting Manual R212-2  Receivables Management       
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/AM_R212-2%20for%20share%20point.pdf"
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17100C,Investment in joint ventures,17100D,LLNS,"To record value of joint venture in Lawrence Livermore National Security, LLC (LLNS)",
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17100C,Investment in joint ventures,17110D,LANS,"To record value of joint venture in Los Alamos National Laboratory, LLC (LANS)",
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17100C,Investment in joint ventures,17120D,Other joint ventures,To record value of other joint ventures,
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17130C,"Pollution remediation obligation recovery receivables, noncurrent portion",17130D,"Pollution remediation obligation recovery receivables, noncurrent portion",To record receivable associated with pollution remediation,Accounting Manual A-200-1:  Accounting and Financial Reporting for Pollution Remediation Obligations     https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17140C,Beneficial interest in split-interest agreements,17140D,Beneficial interest in split-interest agreements,To record receivable associated with split-interest agreements as defined in GASB 81,Accounting Manual E-525:  Endowment and Similar Funds    http://policy.ucop.edu/doc/3410224/AM-E525
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17150C,"Deferred cost of issuance, noncurrent portion",17150D,"Deferred cost of issuance, noncurrent portion",To Record cost of bond issuance to be amortized over the life of the bond (per GASB - only insurance cost),"Accounting Manual P-415-14   Plant Accounting: Bond Financing
+https://sp.ucop.edu/sites/finacct/Accounting%20Manual%20Procedures/Forms/by-section.aspx"
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17160C,Other noncurrent assets,17160D,Other noncurrent assets,To record other current assets,
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17190C,Participants' interest in mutual funds (UCRS/OPEB only),17190D,Participants' interest in mutual funds (UCRS/OPEB only),Records participants' interest in mutual funds. ,
+Assets,15000A,Non Current Assets,17100B,Noncurrent assets,17191C,Participant 403(b) Plan loans (UCRS/OPEB only),17191D,Participant 403(b) Plan loans (UCRS/OPEB only),Records participants' 403(b) plan loans,
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19000C,Debt Refunding,19000D,Debt Refunding,Records deferred outflows of resources representing consumption of net position that applies to a future period related to debt refunding,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19010C,Net pension liability,19010D,Net pension liability,Records deferred outflows of resources representing consumption of net position that applies to a future period related to pension liability,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19020C,Net retiree health benefits,19020D,Net retiree health benefits,Records deferred outflows of resources representing consumption of net position that applies to a future period related to retiree health beefits,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19030C,Interest rate swap agreements,19030D,Interest rate swap agreements,Records deferred outflows of resources representing consumption of net position that applies to a future period related to interest rate swap agreements,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19040C,Asset retirement obligation,19040D,Asset retirement obligation,Records deferred outflows of resources representing consumption of net position that applies to a future period related to asset retirment obligations,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19050C, Sale-leaseback agreements,19050D,Sale-leaseback agreements,Records deferred outflows of resources representing consumption of net position that applies to a future period related to sale-leaseback agreements,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,19000A,Deferred outflows,19000B,Deferred Outflows  ,19090C,Other,19090D,Other,Records deferred outflows of resources representing consumption of net position that applies to a future period related to other activities,"IRM No 65 - GASB 65 
+http://www.ucop.edu/financial-accounting/dirbf/dep-irms/files/gasb65/issues-resolution-memo-no-65-1.pdf"
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
+Assets,,,,,,,,,,
